@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet"
+    />
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+   <header>
+    <h1>Rikss Website</h1>
+    <nav>
+        <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Profile">Profile</a></li>
+            <li><a href="#Galery">Galery</a></li>
+            <li><a href="#Video">Video</a></li>
+            <li><a href="BukuTamu">Buku Tamu</a></li>
+        </ul>
+    </nav>
+   </header> 
+
+   <main>
+    <section id="Home">
+        <h2>Selamat Datang di Website</h2>
+        <p>This is the home page of rikss website</p>
+        <a href="#Profile" class="btn">Lihat Profile</a>
+    </section>
+    <section id="About">
+        <h2>About</h2>
+        <p>Website ini dibuat untuk menampilkan informasi mengenai diri saya, seperti profil pribadi, riwayat pendidikan, hobi, dan berbagai kegiatan yang saya sukai. 
+            Melalui website ini, saya juga dapat membagikan informasi dengan lebih mudah sekaligus melatih kemampuan dalam membuat dan mengembangkan website sebagai bagian
+             dari proses belajar di bidang teknologi.
+    </section>
+    <section id="Profile">
+        <h2>Profile</h2>
+        <div class="profile-container">
+            <div class="profile-photo">
+                <img src="Aset/Galery/WhatsApp Image 2026-06-23 at 10.29.17.jpeg" alt="Foto Profile">
+            </div>
+            <div class="profile-text">
+        <p>Perkenalkan, nama saya Sani Fatresya. Saya merupakan anak kedua dari empat bersaudara dan saat ini berusia 19 tahun. 
+            Saya berasal dari Lampung dan sedang menempuh pendidikan di Universitas Muhammadiyah Kotabumi pada Program Studi Sistem dan Teknologi Informasi.
+             Saya memiliki beberapa hobi, di antaranya jalan-jalan, memasak, dan makan, serta warna favorit saya adalah pink dan biru. Dalam hal kepribadian,
+              saya cenderung introvert, namun saya akan menjadi lebih terbuka dan mudah berinteraksi ketika sudah merasa nyaman dengan lingkungan maupun orang-orang
+               di sekitar saya.</p>
+    </div>
+    </section>
+    <section id="Galery">
+        <h2>Galery</h2>
+        <ul>
+            <li>
+                <figure class="foto-card">
+                    <span class="caption1">Foto 1</span>
+                    <img src="Aset/Galery/WhatsApp Image 2026-06-23 at 10.45.34 (2).jpeg" alt="saya" />
+                    <figcaption>
+                       <h3>Praktek</h3> 
+                       <p>melakukan kegiatan praktek bersama-sama.</p>
+                    </figcaption>
+                </figure>
+            </li>
+            <li>
+                <figure class="foto-card">
+                    <span class="caption1">Foto 2</span>
+                    <img src="Aset/Galery/WhatsApp Image 2026-06-23 at 10.45.34 (3).jpeg" alt="bestie" />
+                    <figcaption>
+                       <h3>Teman-teman</h3> 
+                       <p>Bakar-bakar bersama teman kelas.</p>
+                    </figcaption>
+                </figure>
+            </li>
+             <li>
+                <figure class="foto-card">
+                    <span class="caption1">Foto 3</span>
+                    <img src="Aset/Galery/WhatsApp Image 2026-06-23 at 10.11.21.jpeg" alt="sasa&yuna" />
+                    <figcaption>
+                       <h3>Hallo</h3> 
+                       <p>Sani Fatresya.</p>
+                    </figcaption>
+                </figure>
+            </li>
+        </ul>
+    </section>    
+    <section id="Video">
+        <h2>Kumpulan Video</h2> 
+        <ul> 
+            <li>   
+                <figure>  
+                    <figcaption> 
+                    <p>Video pemandangan Aquarium</p>
+                    </figcaption>     
+                    <video controls><source src="Aset/VIDEO/WhatsApp Video 2026-06-23 at 09.31.53.mp4" type="video/mp4" /></video>
+                </figure>
+            </li>
+            <li>
+                <figure>
+                    <figcaption> 
+                    <p>Video Demo MAHASISWA</p>
+                    </figcaption>      
+                    <video controls><source src="Aset/VIDEO/WhatsApp Video 2026-06-30 at 09.46.50 (1).mp4" type="video/mp4" /></video>
+                </figure>
+            </li> 
+        </ul>   
+    </section>
+    </main>
+    <section id="BukuTamu">
+        <h2>Buku Tamu</h2>
+
+    <div class="guestbook">
+        <form action="#" method="post">
+            <div class="form-group">
+                <label>Nama Lengkap :</label>
+                <input type="text" placeholder="Masukkan nama lengkap" required />
+            </div>
+             <div class="form-group">
+                <label>No HP :</label>
+                <input type="number" placeholder="Masukkan nomor hp" required />
+            </div>
+             <div class="form-group">
+                <label>Email :</label>
+                <input type="email" placeholder="Masukkan email" required />
+            </div>
+            <div class="form-group">
+                <label>Alamat :</label>
+                <textarea rows="5" cols="20" placeholder="Masukkan alamat anda"></textarea>
+            </div>
+            <div class="form-group">
+                <label>Instansi :</label>
+                <input type="text" placeholder="Masukkan instansi" required />
+            </div>
+            <div class="form-group">
+                <label>Pesan :</label>
+                <textarea rows="5" placeholder="Tulis pesan anda"></textarea>
+            </div>
+            <button type="submit">Kirim Pesan</button>
+        </form>
+    </div>
+    </section>
+
+   <footer>
+    <p>copy; 2026 Rikss Website. All rights reserved.</p>
+    <p>
+        <a href="#" target="https://www.instagram.com/sanifatresya_02?igsh=MTh1MTFldW8xa3Bvbw==">Instagram</a>
+        <a href="#" target="https://www.tiktok.com/@aniftresya?_r=1&_t=ZS-97dFS61vkYC">TikTok</a>
+    </p>
+    <p>Contact: <a href="2559201165umko.ac.ic">2559201165@umko.ac.id</a></p>
+   </footer>
+</body>
+</html>
